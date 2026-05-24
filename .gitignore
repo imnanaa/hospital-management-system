@@ -1,0 +1,16 @@
+# Target build folders
+target/
+build/
+out/
+
+# IDE specific files
+.idea/
+*.iml
+*.iws
+.settings/
+.classpath
+.project
+
+# OS specific temporary metadata
+.DS_Store
+Thumbs.db
